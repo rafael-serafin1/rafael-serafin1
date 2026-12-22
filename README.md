@@ -1,5 +1,3 @@
-👋 Hi, I'm Rafael Engel Serafin
-
 <h1 align="center">Hi 👋, I'm Rafael Engel Serafin</h1>
 <h3 align="center">Computer Science Student</h3>
 
