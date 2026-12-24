@@ -1,5 +1,6 @@
 <h1 align="center">Hi 👋, I'm Rafael Engel Serafin</h1>
-<h3 align="center">Computer Science Student</h3><p align="center">
+<h3 align="center">Computer Science Student</h3>
+<p align="center">
   <a href="https://rafael-serafin1.github.io/portfolio-rafael-serafin/">
     <img src="https://img.shields.io/badge/Website-102216?style=for-the-badge&logo=aboutdotme&logoColor=11d452" alt="Website" />
   </a>
@@ -15,9 +16,16 @@
   <a href="https://www.instagram.com/_skrom12/">
     <img src="https://img.shields.io/badge/Instagram-102216?style=for-the-badge&logo=instagram&logoColor=11d452" alt="Instagram" />
   </a>
-</p><hr /><p align="center">
+</p>
+<hr />
+<p align="center">
   <img src="https://komarev.com/ghpvc/?username=rafael-serafin1&color=11d452&style=for-the-badge" alt="Profile views" />
-</p>💻 Tech Stack
+</p>
+
+<div align="center">
+  <h1>💻 Tech Stack </h1>
+</div>
+
 <p align="center">
   <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
@@ -36,13 +44,21 @@
   <img src="https://img.shields.io/badge/VS_Code-102216?style=for-the-badge&logo=visualstudiocode&logoColor=11d452" alt="Visual Studio Code" />
   <img src="https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white" alt="npm" />
   <img src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white" alt="Notion" />
-</p>📊 GitHub Analytics
+</p>
+
+<div align="center">
+  <h1>📊 GitHub Analytics </h1>
+</div>
+
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=rafael-serafin1&show_icons=true&hide_border=true&bg_color=00000000&title_color=11d452&icon_color=11d452&hide=contribs" alt="GitHub statistics" />
-</p><p align="center">
+</p>
+<p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rafael-serafin1&layout=compact&hide_border=true&bg_color=00000000&title_color=11d452" alt="Most used languages" />
-</p><p align="center">
+</p>
+<p align="center">
   <img src="https://streak-stats.demolab.com/?user=rafael-serafin1&hide_border=true&background=00000000&ring=11d452&fire=11d452&currStreakLabel=11d452" alt="GitHub contribution streak" />
-</p><p align="center">
+</p>
+<p align="center">
   <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=rafael-serafin1&bg_color=102216&color=11d452&line=11d452&point=11d452&area=true&hide_border=true" alt="GitHub activity graph" width="100%" />
 </p>
